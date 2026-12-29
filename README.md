@@ -1,65 +1,93 @@
-# Terra Digital. Freedom - VLESS Reality Setup Guide (EN / FA)
+# VLESS Reality Setup Guide 2026 - Happ, Hiddify, v2rayNG, Streisand (EN / FA / AR / RU)
 
-Fast, private VLESS Reality access with 24/7 auto-delivery and CryptoBot (USDT / TON / TRX) + Telegram Stars payments
+Fast, private **VLESS + XTLS-Reality** configuration guide with **24/7 auto-delivery**, QR codes, and global payments via **CryptoBot (USDT / TON / TRX)** and **Telegram Stars**
 
-Bot: https://t.me/terradigital_freedom_bot
+Official Bot: **https://t.me/terradigital_freedom_bot**
 
----
-
-## Quick Setup (English)
-
-### Supported Clients
-- **Android:** Happ, Hiddify, v2rayNG, v2RayTun
-- **iOS:** Happ, Hiddify, Streisand, Shadowrocket
-- **Windows / macOS / Linux:** Hiddify, v2rayN
-
-### 3-Step Import
-1. Open [@terradigital_freedom_bot](https://t.me/terradigital_freedom_bot) and choose a plan (low-cost 3-day test available)
-2. Copy your `vless://` link or scan the QR code delivered automatically
-3. In your client tap **+** -> **Import from Clipboard** and press **Connect**
-
-### Recommended Tips
-- Keep your device clock set to **Automatic (NTP)** (required for Reality TLS)
-- Use `sni=www.google.com` and `fp=chrome` (already pre-configured in every issued link)
-- Referral program: send `/ref` in the bot to get your link and earn **+3 bonus days** per paid referral
-
-### Payments
-- **CryptoBot:** USDT, TON, TRX (works globally without bank cards)
-- **Telegram Stars:** instant in-app checkout
+> Keywords: `vless`, `vless reality`, `xray`, `xtls-rprx-vision`, `hiddify`, `happ`, `v2rayng`, `streisand`, `shadowrocket`, `sing-box`, `iran vpn`, `iraq vpn`, `vpn telegram bot`, `cryptobot usdt`
 
 ---
 
-## راهنمای سریع اتصال (فارسی)
+## Quick Comparison
 
-دسترسی سریع و امن VLESS Reality با تحویل خودکار 24/7 و پرداخت با ارز دیجیتال (USDT / TON / TRX) و Telegram Stars
+| Feature | Terra Digital. Freedom |
+|---|---|
+| Protocol | **VLESS + XTLS-Reality** (`encryption=none`, `fp=chrome`, `sni=www.google.com`) |
+| Delivery | **24/7 instant auto-delivery** + QR code + setup PDF |
+| Clients | Happ, Hiddify, v2rayNG, v2RayTun, Streisand, Shadowrocket, v2rayN |
+| Payments | **CryptoBot (USDT / TON / TRX)** & **Telegram Stars** |
+| Low-cost test | **3-day express test** available |
+| Referral bonus | **`/ref` -> +3 free days** per paid friend |
 
-ربات: https://t.me/terradigital_freedom_bot
+---
 
-### برنامه‌های پیشنهادی
+## 1. English - 3-Step Setup
+
+1. Open [@terradigital_freedom_bot](https://t.me/terradigital_freedom_bot) and pick a plan (start with a cheap 3-day test)
+2. Copy your `vless://` link or scan the QR code delivered in chat
+3. In **Happ / Hiddify / v2rayNG / Streisand** tap **+** -> **Import from Clipboard** -> **Connect**
+
+### Troubleshooting Tips
+- Keep your device clock on **Automatic (NTP)** (required for Reality TLS handshake)
+- Turn off any other active VPN before connecting
+- Share your personal link via `/ref` in the bot to earn **+3 bonus days** for each paid order
+
+---
+
+## 2. فارسی (Farsi / Persian) - راهنمای سریع اتصال VLESS Reality
+
+دسترسی سریع و امن **VLESS Reality** برای **اندروید، آیفون و ویندوز** با تحویل خودکار **24/7** و پرداخت با **USDT / TON / TRX (CryptoBot)** و **Telegram Stars**
+
+ربات رسمی: **https://t.me/terradigital_freedom_bot**
+
+### برنامه‌های پشتیبانی شده
 - **اندروید:** Happ, Hiddify, v2rayNG, v2RayTun
 - **آیفون (iOS):** Happ, Hiddify, Streisand, Shadowrocket
 - **ویندوز / مک / لینوکس:** Hiddify, v2rayN
 
 ### اتصال در 3 مرحله
-1. وارد ربات [@terradigital_freedom_bot](https://t.me/terradigital_freedom_bot) شوید و پلن مورد نظر را انتخاب کنید (امکان تست ارزان 3 روزه وجود دارد)
-2. لینک `vless://` را کپی کنید یا کد QR را اسکن کنید
+1. وارد ربات [@terradigital_freedom_bot](https://t.me/terradigital_freedom_bot) شوید و پلن دلخواه را انتخاب کنید (تست ارزان 3 روزه فعال است)
+2. لینک `vless://` را کپی یا کد QR را اسکن کنید
 3. در برنامه روی **+** بزنید -> **Import from Clipboard** و دکمه اتصال را بزنید
 
-### نکات مهم
-- ساعت گوشی حتماً روی حالت **خودکار (Automatic)** باشد
-- برای دریافت **+3 روز هدیه** به ازای هر دوست، دستور `/ref` را در ربات ارسال کنید
-- پرداخت بدون نیاز به کارت بانکی از طریق **CryptoBot (USDT / TON / TRX)** فعال است
+### برنامه معرفی دوستان (Referral)
+- دستور **`/ref`** را در ربات ارسال کنید و لینک اختصاصی خود را بگیرید
+- برای هر دوست که خرید انجام دهد، **+3 روز رایگان** هدیه می‌گیرید
 
 ---
 
-## Promo Post Template (Telegram Channels / RevShare)
+## 3. العربية (Arabic) - دليل اعداد VLESS Reality
+
+اتصال سريع وآمن بتقنية **VLESS + XTLS-Reality** مع تسليم فوري **24/7** والدفع عبر **CryptoBot (USDT / TON / TRX)** أو **Telegram Stars**
+
+البوت الرسمي: **https://t.me/terradigital_freedom_bot**
+
+1. افتح البوت [@terradigital_freedom_bot](https://t.me/terradigital_freedom_bot) واختر الباقة (متوفر اختبار لمدة 3 ايام)
+2. انسخ رابط `vless://` او امسح رمز QR
+3. داخل **Happ / Hiddify / v2rayNG / Streisand** اضغط **+** ثم **Import from Clipboard** واتصل
+4. ارسل **`/ref`** داخل البوت للحصول على **+3 ايام مجانية** لكل صديق يطلب باقة
+
+---
+
+## 4. Русский - Быстрая настройка VLESS Reality
+
+1. Откройте [@terradigital_freedom_bot](https://t.me/terradigital_freedom_bot) и выберите тариф (есть тест на 3 дня)
+2. Скопируйте ссылку `vless://` или отсканируйте QR-код
+3. В **Happ / Hiddify / v2rayNG / v2RayTun** нажмите **+** -> **Добавить из буфера обмена** и подключитесь
+4. Отправьте **`/ref`** в боте и получайте **+3 дня бесплатно** за каждого оплатившего друга
+
+---
+
+## Telegram Channel Promo Post (RevShare / Barter)
 
 ```text
-Terra Digital. Freedom - Fast VLESS Reality
-- 24/7 auto-delivery + QR code + setup guides
-- Works on Happ, Hiddify, v2rayNG, Streisand
+Terra Digital. Freedom - VLESS Reality (24/7)
+- Fast auto-delivery + QR + PDF guides
+- Happ, Hiddify, v2rayNG, Streisand, Shadowrocket
 - Pay with USDT / TON / TRX (CryptoBot) or Telegram Stars
-- Invite friends via /ref and earn +3 free days per order
+- Use /ref to earn +3 free days per paid order
 
 Start: https://t.me/terradigital_freedom_bot
 ```
+
+#vless #vlessreality #xray #hiddify #happ #v2rayng #streisand #singbox #iran #iraq #telegrambot #cryptobot #usdt #ton
