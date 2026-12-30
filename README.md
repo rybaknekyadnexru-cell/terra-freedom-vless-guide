@@ -12,11 +12,13 @@ Official Bot: **https://t.me/terradigital_freedom_bot**
 
 | Feature | Terra Digital. Freedom |
 |---|---|
-| Protocol | **VLESS + XTLS-Reality** (`encryption=none`, `fp=chrome`, `sni=www.google.com`) |
-| Delivery | **24/7 instant auto-delivery** + QR code + setup PDF |
-| Clients | Happ, Hiddify, v2rayNG, v2RayTun, Streisand, Shadowrocket, v2rayN |
+| Protocol | **VLESS + XTLS-Reality** (`encryption=none`, `fp=chrome`, `sni=www.google.com`) + **AmneziaWG 1.5** (Wi-Fi + LTE + Routers) |
+| Delivery | **24/7 instant auto-delivery** + QR code + setup PDF (email bundle on marketplaces) |
+| LTE Verified | **4/4 ALL GREEN** (Rostelecom, Yota, Tele2, MegaFon & more) |
+| Plans | **3 days up to 11 months** (`2 / 3 / 6 / 9 / 11 mo`) - **-15% New Year promo through 11.01.2027** |
+| Clients | Happ, Hiddify, v2rayNG, v2RayTun, Streisand, Shadowrocket, v2rayN, AmneziaWG 1.5 (Keenetic / ASUS Merlin) |
 | Payments | **CryptoBot (USDT / TON / TRX)** & **Telegram Stars** |
-| Low-cost test | **3-day express test** available |
+| Low-cost test | **FREE test key on request (`/support`)** + **3-day express test** |
 | Referral bonus | **`/ref` -> +3 free days** per paid friend |
 
 ---
@@ -69,11 +71,11 @@ Official Bot: **https://t.me/terradigital_freedom_bot**
 
 ---
 
-## 4. Русский - Быстрая настройка VLESS Reality
+## 4. Русский - Быстрая настройка VLESS Reality и AmneziaWG 1.5
 
-1. Откройте [@terradigital_freedom_bot](https://t.me/terradigital_freedom_bot) и выберите тариф (есть тест на 3 дня)
-2. Скопируйте ссылку `vless://` или отсканируйте QR-код
-3. В **Happ / Hiddify / v2rayNG / v2RayTun** нажмите **+** -> **Добавить из буфера обмена** и подключитесь
+1. Откройте [@terradigital_freedom_bot](https://t.me/terradigital_freedom_bot) - доступен **БЕСПЛАТНЫЙ тест-ключ** через `/support` (проверьте свой Wi-Fi, LTE или роутер перед покупкой) и тарифы до **11 месяцев** (скидка **-15% до 11.01.2027**)
+2. Скопируйте ссылку `vless://` или отсканируйте QR-код (для роутеров **Keenetic / ASUS Merlin** доступен совместимый профиль **AmneziaWG 1.5**, проверенный на Wi-Fi + LTE)
+3. В **Happ / Hiddify / v2rayNG / v2RayTun** нажмите **+** -> **Добавить из буфера обмена** и подключитесь (**4/4 LTE:** Ростелеком, Yota, Tele2, МегаФон и многие другие)
 4. Отправьте **`/ref`** в боте и получайте **+3 дня бесплатно** за каждого оплатившего друга
 
 ---
